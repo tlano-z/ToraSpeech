@@ -1,0 +1,64 @@
+{
+  "tts": {
+    "models_dir": "models/tts",
+    "yomi_dir": "models/chibi-yomi",
+    "model": "chibi-tts-torano",
+    "voice": "torano",
+    "device": "cpu",
+    "speed": 1.0,
+    "pitch_shift": 0.0,
+    "pitch_range": 1.0,
+    "seed": 0,
+    "text_limit": 100,
+    "cache_enabled": true,
+    "cache_max_entries": 32,
+    "warmup_on_connect": true
+  },
+  "asr": {
+    "enabled": true,
+    "model_dir": "models/chibi-asr",
+    "device": "cpu",
+    "preload_on_startup": false,
+    "input_device": "",
+    "input_gain": 1.0,
+    "mode": "auto",
+    "ptt_key": "LeftCtrl",
+    "tts_text_source": "text",
+    "streaming_preview": true,
+    "send_osc_typing": true,
+    "pause_during_playback": false,
+    "playback_release_cooldown_sec": 0.25,
+    "vad_engine": "rms",
+    "vad_start_threshold": 0.025,
+    "vad_stop_threshold": 0.015,
+    "silence_sec": 0.55,
+    "min_speech_sec": 0.25,
+    "pre_roll_sec": 0.25,
+    "max_utterance_sec": 10.0,
+    "long_speech_silence_sec": 0.22,
+    "hard_max_utterance_sec": 15.0,
+    "stream_interval_sec": 0.64,
+    "silero_threshold": 0.5,
+    "min_chars": 1
+  },
+  "audio": {
+    "device_names": [],
+    "pre_silence_sec": 0.1,
+    "post_silence_sec": 0.1,
+    "normalize_audio": true,
+    "output_gain": 1.0
+  },
+  "osc": {
+    "enabled_by_default": true,
+    "host": "127.0.0.1",
+    "port": 9000,
+    "chatbox_input_address": "/chatbox/input",
+    "chatbox_typing_address": "/chatbox/typing",
+    "typing_resend_interval_sec": 3.0
+  },
+  "ui": {
+    "window_title": "ToraSpeech",
+    "max_fixed_phrases": 8,
+    "fixed_button_label_max_chars": 16
+  }
+}

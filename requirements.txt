@@ -1,0 +1,16 @@
+# Core app dependencies
+wxPython>=4.2.1
+numpy>=1.26.0,<3
+sounddevice>=0.4.6
+soundfile>=0.12.1,<1
+python-osc>=1.8.3
+requests>=2.32.0
+safetensors>=0.4.0
+
+# PyTorch (install CPU wheel via setup.bat / --extra-index-url https://download.pytorch.org/whl/cpu)
+torch>=2.4.0,<3
+
+# chibi speech stack (pinned commit tarballs: works even without git installed)
+chibi-yomi @ https://github.com/simulacra-inc/chibi-yomi/archive/1411ef4a15374c33605bfeb0561f45c3e50770c6.tar.gz
+chibi-tts @ https://github.com/simulacra-inc/chibi-tts/archive/862e58717ac5bc9373e6dd9b2f7b6172d6d095bf.tar.gz
+chibi-asr @ https://github.com/simulacra-inc/chibi-asr/archive/9c6bbd68d7e10907b487d06d77848f8859dcd9af.tar.gz

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local user config (copy from config/app_settings.example.json)
+config/app_settings.json
+config/app_settings.local.json
+
+# Downloaded / bundled model weights (kept out of git history; downloaded via setup.bat or bundled in release ZIP)
+models/**/*.safetensors
+models/**/config.json
+models/**/words.tsv
+models/**/*.part
+models/**/.cache/
+
+# PyInstaller & release artifacts
+dist/
+build/work/
+build/hf_*/
+*.zip
+
+# Local dev & logs
+dev/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

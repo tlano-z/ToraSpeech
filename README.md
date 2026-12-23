@@ -2,7 +2,7 @@
 
 軽量ローカル音声合成 **[chibi-tts](https://github.com/simulacra-inc/chibi-tts)** とローカル音声認識 **[chibi-asr](https://github.com/simulacra-inc/chibi-asr)** を内蔵した、VRChat 向けのデスクトップ読み上げ＆疑似ボイスチェンジャーアプリです。
 
-**GPU 不要（CPU のみで高速動作）**・**外部サーバー起動不要（アプリ単体完結）**で、入力テキストやマイク音声をリアルタイムに合成音声へ変換し、仮想マイク（VB-Cable 等）とヘッドセットへ同時再生しながら VRChat の Chatbox へ OSC 送信できます。
+**GPU 不要（CPU のみで高速動作）**・**外部サーバー起動不要（アプリ単体完結）**で、入力テキストやマイク音声を合成音声へ変換し、仮想マイク（VB-Cable 等）とヘッドセットへ同時再生しながら VRChat の Chatbox へ OSC 送信できます。
 
 ---
 

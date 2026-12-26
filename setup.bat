@@ -10,18 +10,19 @@ echo   ToraSpeech Setup (Python 3.12 / CPU)
 echo ============================================
 
 where uv >nul 2>&1
-if not errorlevel 1 (
-    echo [INFO] uv detected. Creating Python 3.12 virtual environment...
-    if not exist "%VENV_PY%" (
-        uv venv "%VENV_DIR%" --python 3.12
-        if errorlevel 1 goto :error_exit
-    )
-    echo [INFO] Installing dependencies (PyTorch CPU + chibi-tts / chibi-yomi / chibi-asr)...
-    uv pip install --python "%VENV_PY%" --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match -r "%SCRIPT_DIR%requirements.txt"
-    if errorlevel 1 goto :error_exit
-    goto :download_models
-)
+if errorlevel 1 goto :fallback_python
 
+echo [INFO] uv detected. Creating Python 3.12 virtual environment...
+if not exist "%VENV_PY%" (
+    uv venv "%VENV_DIR%" --python 3.12
+    if errorlevel 1 goto :error_exit
+)
+echo [INFO] Installing dependencies (PyTorch CPU + chibi-tts / chibi-yomi / chibi-asr)...
+uv pip install --python "%VENV_PY%" --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match -r "%SCRIPT_DIR%requirements.txt"
+if errorlevel 1 goto :error_exit
+goto :download_models
+
+:fallback_python
 echo [INFO] uv not found. Falling back to system Python 3.11+...
 if not exist "%VENV_PY%" (
     py -3.12 -m venv "%VENV_DIR%" >nul 2>&1
